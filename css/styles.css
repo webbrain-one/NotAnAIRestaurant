@@ -123,31 +123,6 @@ body{
 #address p {
     color:#557c3e;
 }
-
-@media (max-width: 769px ) {
-    .navbar-brand{
-        padding-top: 10px;
-        height: 80px;
-    }
-    #collapsable-nav a{
-        font-size: 1.2em;
-    }
-    #collapsable-nav a span{
-        font-size: 1em;
-        margin-right: 5px;
-    }
-    
-}
-@media (max-width: 576px) {
-    #logo-img {
-        width: 65px;
-        height: 100px;
-    }
-    .navbar-toggler-icon{
-        width: 20px;
-        height: 20px;
-    }
-}
 #menu3{
     background-color: #f5b506;
     color: #000;
@@ -168,4 +143,78 @@ body{
     margin: 10px;
     border-radius: 0px;
     box-shadow: #53a5f1 0px 0px 10px;
+}
+#imageDiv, #textDiv {
+  width: 100%;
+  min-height: 100px;
+  box-sizing: border-box;
+}
+
+#imageDiv {
+  width: 100%;
+  height: auto; /* Maintain aspect ratio */
+  max-width: 100%; /* Prevent overflow */
+  display: flex;
+  background: 01180f;
+  border: 1px solid #000000;
+  align-items: center;
+  justify-content: center;
+}
+#imageDiv img {
+  max-width: 80%; 
+  height: auto; 
+  display: block;
+  align-items: center;
+  justify-content: center;
+}
+
+#textDiv {
+  display: block;
+  font-family: sans-serif;
+  padding: 1rem;
+  background: #01180f;
+  border: 1px solid #bbaa10;
+  padding: 10px 150px;
+  
+}
+#info{
+    padding-left: 150px;
+}
+@media (max-width: 769px ) {
+    .navbar-brand{
+        padding-top: 10px;
+        height: 80px;
+    }
+    #collapsable-nav a{
+        font-size: 1.2em;
+    }
+    #collapsable-nav a span{
+        font-size: 1em;
+        margin-right: 5px;
+    }
+    #textDiv {
+  padding: 10px 60px;
+  
+}
+#info{
+    padding-left: 60px;
+}
+    
+}
+@media (max-width: 576px) {
+    #logo-img {
+        width: 65px;
+        height: 100px;
+    }
+    .navbar-toggler-icon{
+        width: 20px;
+        height: 20px;
+    }
+#textDiv {
+  padding: 10px 60px;
+  
+}
+#info{
+    padding-left: 60px;
+}
 }

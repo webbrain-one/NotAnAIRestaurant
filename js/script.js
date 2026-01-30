@@ -341,18 +341,18 @@ function alertboi(){
 function alertboi2(){
     document.getElementById("cont4").textContent="Are you PlayFullll???";
 }
-document.querySelector("#b3").onclick=alertboi;
-document.querySelector("#b4").addEventListener("click",alertboi2);
-document.addEventListener("DOMContentLoaded", function(event){
-document.getElementById("contlast").textContent="Html Loaded";
-console.log(event);
-}
-);
-document.querySelector("body").addEventListener("mousemove", function (event){
-    if(event.shiftKey === true){
-    console.log("x : "+ event.clientX);
-    console.log("y : "+ event.clientY);}
-});
+// document.querySelector("#b3").onclick=alertboi;
+// document.querySelector("#b4").addEventListener("click",alertboi2);
+// document.addEventListener("DOMContentLoaded", function(event){
+// document.getElementById("contlast").textContent="Html Loaded";
+// console.log(event);
+// }
+// );
+// document.querySelector("body").addEventListener("mousemove", function (event){
+//     if(event.shiftKey === true){
+//     console.log("x : "+ event.clientX);
+//     console.log("y : "+ event.clientY);}
+// });
 
 (function (global){
 var ajaxUtils={};
@@ -386,18 +386,52 @@ function handleResponse(request,responseHandler){
     }
 }
 // Expose utility to the global object
-global.$ajaxUtils =ajaxUtils
+global.$ajaxUtils =ajaxUtils;
 })(window);
-document.addEventListener("DOMContentLoaded", function(event){
-    document.querySelector("#b5").addEventListener("click", function(){
-        var self = this;
-        var name = "";
 
-        $ajaxUtils.sendGetRequest("/name.txt", function(request){
-            self.name = request.responseText;
-            console.log(self.name);
-            document.querySelector("#contentX").innerHTML="<h2>Hello "+self.name +"!<\h2>";
+$ajaxUtils.sendGetRequest('data/specials.json', function(request) {
+    // Parse the JSON response
+    const jsonData = JSON.parse(request.responseText);
+    
+    const randomNumber = Math.floor(Math.random() * 6) + 1;
 
-        });
-    });
+    const item = jsonData.food_items.find(food => food.id === randomNumber);
+    
+    if (item) {
+        // Call the populate function with the selected item
+        populateContent(item);
+    } else {
+        console.error('Database not found');
+    }
 });
+
+// Function to populate the divs
+function populateContent(data) {
+    // Create and append image to the first div
+    const imgElement = document.createElement('img');
+    imgElement.src = data.image_url;
+    imgElement.alt = 'Displayed Image';  // Add alt text for accessibility
+    document.getElementById('imageDiv').appendChild(imgElement);
+
+    // Set description in the second div
+    document.getElementById('textDiv').innerHTML = data.description;
+    document.getElementById('foodname').innerHTML = data.name;
+    document.getElementById('textDiv2').innerHTML = data.category;
+    document.getElementById('textDiv3').innerHTML = data.ingredients;
+    document.getElementById('textDiv4').innerHTML = data.calories;
+}
+
+// document.addEventListener("DOMContentLoaded", function(event){
+//     document.querySelector("#b5").addEventListener("click", function(){
+//         var self = this;
+//         var name = "";
+
+//         $ajaxUtils.sendGetRequest("data/secret.txt", function(request){
+//             self.name = request.responseText;
+//             console.log(self.name);
+//             document.querySelector("#contentX").innerHTML="<h2>Hello "+self.name +"!<\h2>";
+
+//         });
+//     });
+// });
+

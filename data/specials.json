@@ -1,0 +1,58 @@
+{
+  "food_items": [
+    {
+      "id": 1,
+      "name": "Sushi",
+      "description": "A cornerstone of traditional Japanese cuisine, sushi features perfectly seasoned vinegared rice paired with the freshest available seafood, most commonly raw fish like tuna or salmon. The dish artfully combines these with crisp vegetables like cucumber or avocado and is often elegantly wrapped in sheets of savory nori (seaweed). Variations are abundant, from hand-pressed nigiri and rolled maki to decorative chirashi bowls. It is a culinary art form emphasizing purity of flavor, seasonality, and exquisite presentation. Every bite is meant to be enhanced with accompaniments like salty soy sauce for dipping, the sharp heat of green wasabi paste, and the palate-cleansing tang of pickled ginger. This harmonious balance of taste and texture makes sushi a globally celebrated and refined dining experience.",
+      "image_url": "images/imgdish1.jpg",
+      "category": "Japanese",
+      "ingredients": ["Rice", "Fish", "Seaweed", "Vegetables", "Soy Sauce"],
+      "calories": 300
+    },
+    {
+      "id": 2,
+      "name": "Noodles",
+      "description": "Versatile staple made from unleavened dough, stretched or rolled flat and cut into various shapes. Can be stir-fried, boiled, or served in broth with vegetables, meat, or sauces. A truly versatile and beloved staple across countless global cuisines, noodles are crafted from unleavened dough typically based on wheat, rice, or buckwheat flour. The dough is expertly stretched, rolled, and cut into an endless variety of shapes and sizes, from thin vermicelli to wide, flat ribbons. Their preparation methods are equally diverse: they can be quickly stir-fried in a blazing hot wok with meats and vegetables, gently boiled and served in a fragrant, simmering broth for soups like ramen or pho, or simply tossed with rich, savory sauces. As a comforting, filling, and adaptable foundation for meals, noodles carry the flavors of their accompanying ingredients, making them a central element in dishes from Italian pasta to Asian stir-fries.",
+      "image_url": "images/imgdish2.jpg",
+      "category": "Asian",
+      "ingredients": ["Wheat Flour", "Eggs", "Vegetables", "Soy Sauce", "Spices"],
+      "calories": 400
+    },
+    {
+      "id": 3,
+      "name": "Paneer",
+      "description": "An Indian cuisine, made by curdling milk with lemon juice or vinegar. Often cooked in rich, spiced gravies or grilled as an appetizer. A quintessential and cherished ingredient in Indian vegetarian cuisine, paneer is a fresh, non-melting cheese made by curdling hot milk with a food acid like lemon juice or vinegar. The resulting curds are pressed into a firm, soft block with a mild, milky flavor and a delightfully crumbly yet dense texture. This blank canvas beautifully absorbs the rich, complex spices of Indian cooking. It is famously featured in iconic dishes like creamy Palak Paneer with spinach or the richly spiced Paneer Butter Masala. Beyond curries, paneer can be marinated and grilled on skewers as tandoori appetizers, cubed into salads, or even crumbled over flatbreads. Its high protein content and versatility make it a dietary staple.",
+      "image_url": "images/imgdish3.jpg",
+      "category": "Indian",
+      "ingredients": ["Milk", "Lemon Juice", "Spices", "Cream", "Herbs"],
+      "calories": 250
+    },
+    {
+      "id": 4,
+      "name": "Chicken",
+      "description": "This dish features tender, succulent pieces of chicken enveloped in a deeply aromatic and flavorful spice gravy. The preparation begins with chicken marinated in a blend of yogurt and spices, which tenderizes the meat and infuses it with flavor. It is then simmered in a luxuriously thick sauce where the star ingredient is a generous amount of crushed or crunched garlic, which caramelizes and lends a robust, savory-sweet backbone. The gravy is built with a classic foundation of onions, tomatoes, and a careful blend of warm, toasted spices like cumin, coriander, and garam masala, creating layers of heat and complexity. Fresh herbs like cilantro are stirred in at the end, adding a bright finish to this hearty and comforting main course, perfect with rice or bread.",
+      "image_url": "images/imgdish4.jpg",
+      "category": "USA",
+      "ingredients": ["Chicken", "Lemon Juice", "Spices", "Vegetables", "Herbs"],
+      "calories": 250
+    },
+    {
+      "id": 5,
+      "name": "Burger",
+      "description": "A quintessential classic of global fast-casual cuisine, the burger centers around a juicy, seasoned ground meat patty—most famously beef—that is grilled, fried, or flame-broiled to perfection. This hearty patty is nestled within a soft, toasted bun, typically a sesame seed bun, which acts as the edible container. The true artistry lies in the customizable toppings and condiments: crisp lettuce, ripe tomato slices, tangy pickles, and rings of raw or caramelized onion are common. It is then dressed with a spread of condiments like ketchup, mustard, and mayonnaise, and often finished with a slice of melted cheese, transforming it into a cheeseburger. Served with a side of fries, it represents the ultimate handheld comfort food.",
+      "image_url": "images/imgdish5.jpg",
+      "category": "American",
+      "ingredients": ["Beef Patty", "Bun", "Lettuce", "Tomato", "Cheese", "Onion", "Pickles", "Ketchup", "Mustard"],
+      "calories": 550
+    },
+    {
+      "id": 6,
+      "name": "Pizza",
+      "description": "An iconic dish of Italian origin that has become a worldwide phenomenon, pizza is a savory creation consisting of a round, flattened base of leavened wheat-based dough. This dough is stretched thin, then topped with a simple, tangy tomato sauce and a generous layer of melted mozzarella cheese. The canvas is then customized with an endless variety of toppings, from classic pepperoni and mushrooms to gourmet ingredients like prosciutto and arugula. Baked at a very high temperature in a deck or wood-fired oven, the result is a perfect combination of a crisp yet chewy crust, gooey cheese, and flavorful toppings. Whether enjoyed as a Neapolitan-style pie, a New York slice, or a deep-dish version, pizza is the universally beloved food of gatherings and casual meals.",
+      "image_url": "images/imgdish6.jpg",
+      "category": "Italian",
+      "ingredients": ["Pizza Dough", "Tomato Sauce", "Mozzarella Cheese", "Pepperoni", "Mushrooms", "Bell Peppers", "Olives", "Basil"],
+      "calories": 850
+    }
+  ]
+}
